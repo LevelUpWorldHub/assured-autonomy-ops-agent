@@ -18,7 +18,7 @@ export const EXERCISE = {
   classification: "UNCLASSIFIED // SIMULATED",
   caveat: "Notional training data. Not a real operation. Not for operational use.",
   product: "Assured Autonomy Ops Agent",
-  company: "Level Up Inc",
+  company: "Level Up World LLC",
   owner: "Mark Yukhimets",
 } as const
 
