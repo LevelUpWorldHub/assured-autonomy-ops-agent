@@ -2,7 +2,7 @@
 
 Paste into `Template_xTech_Live_CES_Quad_Chart.pptx` on Valid Eval. The RFI will not review any other format. Due **5:00 PM ET / 2:00 PM PT, November 24, 2026**. One submission. Pre-registration and on-site registration are mutually exclusive.
 
-Company: Level Up Inc, U.S. small business. Principal: Mark Yukhimets. Add address, phone, and email on the form. CAGE is not required to register.
+Company: Level Up World LLC, U.S. small business. Principal: Mark Yukhimets. Add address, phone, and email on the form. CAGE is not required to register.
 
 Topic: (1) Scaling Assured Autonomy for Operational Use. Supporting: (2) AI/ML.  
 TRL: 4, simulated software prototype. Not TRL 6. Complete subsystem for plan, check, override, and audit. Feeds are adapters.
@@ -66,4 +66,4 @@ Cost: company-funded prototype to date. A 90-day staff-exercise pilot is a plann
 
 Transition: prize authority is 10 U.S.C. § 4025 and does not promise a contract. Follow-on paths named in the RFI include §§ 4114, 4022, 4023, 4001, 4021, 3458, and 15 U.S.C. §§ 3703 and 638. Dual use is the same agent with a commercial rule pack for disaster and depot logistics.
 
-Company: Level Up Inc. U.S. small business. Principal Mark Yukhimets. CAGE to be obtained for payment, not required at registration.
+Company: Level Up World LLC. U.S. small business. Principal Mark Yukhimets. CAGE to be obtained for payment, not required at registration.

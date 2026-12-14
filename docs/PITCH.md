@@ -1,6 +1,6 @@
 # Pitch — Assured Autonomy Ops Agent
 
-Level Up Inc · Mark Yukhimets · U.S. small business  
+Level Up World LLC · Mark Yukhimets · U.S. small business  
 xTech|Live at CES 2027 · Booth 60508, Eureka Park  
 Primary topic: Scaling Assured Autonomy for Operational Use  
 Supporting topic: Artificial Intelligence and Machine Learning

@@ -2,7 +2,7 @@
 
 Unclassified simulated mission-support console for contested logistics. A planner (Grok, when configured, or a deterministic fallback) proposes resupply routes and schedules. A deterministic validator checks every plan against commander rules before anything can move. Waivable holds can be overridden in one tap. Hard blocks cannot. Every proposal, rejection, fallback, and decision is written to a hash-chained audit log.
 
-Built by Level Up Inc (Mark Yukhimets, U.S. small business) as a working demo for Army xTech|Live at CES 2027, topics Scaling Assured Autonomy for Operational Use and Artificial Intelligence and Machine Learning.
+Built by Level Up World LLC (Mark Yukhimets, U.S. small business) as a working demo for Army xTech|Live at CES 2027, topics Scaling Assured Autonomy for Operational Use and Artificial Intelligence and Machine Learning.
 
 This is notional training data for Exercise Steadfast Haul in fictional AO Copper. It is not a real operation and not for operational use.
 
